@@ -1,0 +1,5 @@
+Check,Expected (independent method),Actual (dashboard data),Result
+Daily return recomputed by hand,-1.9195%,-1.9195%,True
+MA20 recomputed as plain average,111.2185,111.2185,True
+Date filter row count (2015),252,252,True
+Avg close: sum/len vs mean(),46.7138,46.7138,True
